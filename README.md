@@ -48,21 +48,9 @@
 
 ---
 
-### 🎮 Now Playing
 
-<p align="center">
-  <img src="https://img.shields.io/badge/忘却前夜-Morimens-9370DB?style=flat-square" />
-  <img src="https://img.shields.io/badge/重返未来-1999-FF6F61?style=flat-square" />
-  <img src="https://img.shields.io/badge/烟雨江湖-江湖路远-2E8B57?style=flat-square" />
-</p>
 
-### 📚 Off-Duty Interests
 
-- ✍️ 古典文学与诗词 —— 三国、道德经、论语，常读常新
-- 🧮 数学建模玩家，曾用 ODE + 最小二乘搞过电磁悬浮故障检测
-- 🎲 抽卡概率计算器本人，期望值面前人人平等
-- 🏛️ 希腊神话爱好者，奥林匹斯吃瓜群众
-- 🤖 AI-native 开发探索中，Trae IDE + vibe coding 玩得不亦乐乎
 
 ---
 
