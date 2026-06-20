@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shy&color=blueviolet&style=flat-square&label=Profile+Views" />
-  <img src="https://img.shields.io/badge/Status-Grinding%20LeetCode...jk%20Luogu-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Compiling...-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Mood-%E7%9F%A5%E5%85%B6%E4%B8%8D%E5%8F%AF%E8%80%8C%E4%B8%BA%E4%B9%8B-blueviolet?style=flat-square" />
 </p>
 
@@ -48,9 +48,17 @@
 
 ---
 
+### 🔭 Fun Facts
 
+- 🌱 正在学习如何让 bug 自己修复自己（暂未成功）
+- 🐛 调试代码时坚信「最后一行改完就能跑」，已坚信 999 次
+- ⚡ 写注释时文采飞扬，写完代码三天后自己都看不懂
+- 🎯 人生信条：能 O(n) 解决的，绝不多想
+- 📦 commit message 两大风格：「fix bug」和「fix fix bug」
 
+### 💬 Random Quote
 
+> 「talk is cheap, show me the code」—— 出处不明，但很有道理
 
 ---
 
