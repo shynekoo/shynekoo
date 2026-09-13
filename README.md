@@ -29,8 +29,8 @@
   <img src="https://img.shields.io/badge/动态规划-9cf?style=flat-square" />
   <img src="https://img.shields.io/badge/DFS/BFS-success?style=flat-square" />
   <img src="https://img.shields.io/badge/二分答案-yellow?style=flat-square" />
-  <img src="https://img.shields.io/badge/DFS%2FDijkstra-red?style=flat-square" />
-  <img src="https://img.shields.io/badge/双指针%2F滑动窗口-purple?style=flat-square" />
+  <img src="https://img.shields.io/badge/Bellman-Ford%2FDijkstra-red?style=flat-square" />
+  <img src="https://img.shields.io/badge/网络流%2F二分图匹配-purple?style=flat-square" />
 </p>
 
 ---
