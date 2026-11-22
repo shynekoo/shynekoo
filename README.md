@@ -18,9 +18,7 @@
 
 ## 01 / About
 
-I'm **Shy**, known as **shynekoo** on GitHub. I write Android clients in Java and care most about the parts users rarely see: parsing messy input, keeping features usable offline, and making small interfaces feel deliberate.
-
-My public work is centered on CampusKit, a native Android campus assistant. Competitive programming and C++ are long-standing interests; the algorithmic side shows up in the parsing and rule layers behind that app. I prefer direct platform integration over developer-run relays, and local encryption over cloud storage.
+**Shy** / shynekoo. Native Android in Java; interested in parsing, offline-first design and algorithms.
 
 <p align="center">
   <picture>
@@ -40,9 +38,7 @@ My public work is centered on CampusKit, a native Android campus assistant. Comp
   </picture>
 </p>
 
-**[CampusKit](https://github.com/shynekoo/CampusKit)** — 科信小助手, an open-source third-party Android assistant for students at Hebei University of Engineering, Kexin College. It brings timetable import and offline schedules, grades and GPA, empty-classroom lookup, and campus service shortcuts into one small native app.
-
-[Releases](https://github.com/shynekoo/CampusKit/releases/latest) · [Architecture](https://github.com/shynekoo/CampusKit/blob/main/docs/architecture.md) · [Security notes](https://github.com/shynekoo/CampusKit/blob/main/docs/security.md)
+**[CampusKit](https://github.com/shynekoo/CampusKit)** · 科信小助手 · [Releases](https://github.com/shynekoo/CampusKit/releases/latest) · [Docs](https://github.com/shynekoo/CampusKit/blob/main/docs/architecture.md)
 
 <p align="center">
   <picture>
@@ -62,8 +58,6 @@ My public work is centered on CampusKit, a native Android campus assistant. Comp
   </picture>
 </p>
 
-Java, Python and the Android toolchain come from public work; C++ and MATLAB are long-standing interests. Libraries are the ones CampusKit builds with.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg">
@@ -82,8 +76,6 @@ Java, Python and the Android toolchain come from public work; C++ and MATLAB are
   </picture>
 </p>
 
-Live contributions and pinned repositories are shown directly below this README on the profile.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg">
@@ -91,7 +83,5 @@ Live contributions and pinned repositories are shown directly below this README 
     <img alt="" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg" width="760">
   </picture>
 </p>
-
-<p align="center"><sub>LESS NOISE. BETTER SOFTWARE.</sub></p>
 
 <p align="center"><em>路漫漫其修远兮，吾将上下而求索</em></p>
