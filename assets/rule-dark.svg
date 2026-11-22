@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="26" viewBox="0 0 760 26" role="img">
+  <defs>
+  </defs>
+  <path d="M0,13 H760" stroke="#1D2A3D" stroke-width="1"/>
+  <path d="M0,13 H52" stroke="#58D6C9" stroke-width="2"/>
+  <path d="M66,9 L70,13 L66,17 L62,13 Z" fill="#58D6C9"/>
+  <path d="M736,13 h10 M741,8 v10" stroke="#2A3E57" stroke-width="1"/>
+</svg>

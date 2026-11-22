@@ -1,69 +1,97 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Shy+%F0%9F%91%8B;Competitive+Programmer;C%2B%2B+%26+Algorithm+Enthusiast;%E7%9F%A5%E5%85%B6%E4%B8%8D%E5%8F%AF%E8%80%8C%E4%B8%BA%E4%B9%8B" alt="Typing SVG" />
-</h1>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/hero-light.svg">
+    <img alt="Shy — shynekoo. Android, Java and algorithms. Less noise. Better software." src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/hero-dark.svg" width="760">
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shy&color=blueviolet&style=flat-square&label=Profile+Views" />
-  <img src="https://img.shields.io/badge/Status-Compiling...-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/Mood-%E7%9F%A5%E5%85%B6%E4%B8%8D%E5%8F%AF%E8%80%8C%E4%B8%BA%E4%B9%8B-blueviolet?style=flat-square" />
-</p>
-
----
-
-### 🛠️ Tech Stack
+<p align="center"><sub><a href="#01--about">ABOUT</a> / <a href="#02--featured-project">FEATURED</a> / <a href="#03--tech-stack">STACK</a> / <a href="#04--activity">ACTIVITY</a></sub></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-light.svg">
+    <img alt="" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg" width="760">
+  </picture>
 </p>
 
-### 🧠 Algorithm Toolbox
+## 01 / About
+
+I'm **Shy**, known as **shynekoo** on GitHub. I write Android clients in Java and care most about the parts users rarely see: parsing messy input, keeping features usable offline, and making small interfaces feel deliberate.
+
+My public work is centered on CampusKit, a native Android campus assistant. Competitive programming and C++ are long-standing interests; the algorithmic side shows up in the parsing and rule layers behind that app. I prefer direct platform integration over developer-run relays, and local encryption over cloud storage.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/动态规划-9cf?style=flat-square" />
-  <img src="https://img.shields.io/badge/DFS/BFS-success?style=flat-square" />
-  <img src="https://img.shields.io/badge/二分答案-yellow?style=flat-square" />
-  <img src="https://img.shields.io/badge/Bellman-Ford%2FDijkstra-red?style=flat-square" />
-  <img src="https://img.shields.io/badge/网络流%2F二分图匹配-purple?style=flat-square" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-light.svg">
+    <img alt="" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg" width="760">
+  </picture>
 </p>
 
----
-
-### 📊 GitHub Stats
+## 02 / Featured project
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shy&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shy&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/project-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/project-light.svg">
+    <img alt="CampusKit — an open-source native Android campus assistant" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/project-dark.svg" width="760">
+  </picture>
 </p>
+
+**[CampusKit](https://github.com/shynekoo/CampusKit)** — 科信小助手, an open-source third-party Android assistant for students at Hebei University of Engineering, Kexin College. It brings timetable import and offline schedules, grades and GPA, empty-classroom lookup, and campus service shortcuts into one small native app.
+
+[Releases](https://github.com/shynekoo/CampusKit/releases/latest) · [Architecture](https://github.com/shynekoo/CampusKit/blob/main/docs/architecture.md) · [Security notes](https://github.com/shynekoo/CampusKit/blob/main/docs/security.md)
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shy&theme=tokyonight&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-light.svg">
+    <img alt="" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg" width="760">
+  </picture>
 </p>
 
----
-
-### 🔭 Fun Facts
-
-- 🌱 正在学习如何让 bug 自己修复自己（暂未成功）
-- 🎯 人生信条：能 O(n) 解决的，绝不多想
-- 📦 commit message 两大风格：「fix bug」和「fix fix bug」
-
-### 💬 Random Quote
-
-> 「talk is cheap, show me the code」—— 出处不明，但很有道理
-
----
+## 03 / Tech stack
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/stack-light.svg">
+    <img alt="Tech stack: Java, Python, C++, MATLAB; Android SDK, Native View, Keystore, Git; ZXing, PDFBox, Bouncy Castle, Alipay SDK" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/stack-dark.svg" width="760">
+  </picture>
 </p>
 
+Java, Python and the Android toolchain come from public work; C++ and MATLAB are long-standing interests. Libraries are the ones CampusKit builds with.
+
 <p align="center">
-  <em>路漫漫其修远兮，吾将上下而求索</em>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-light.svg">
+    <img alt="" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg" width="760">
+  </picture>
 </p>
+
+## 04 / Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/activity-light.svg">
+    <img alt="Public profile snapshot: 3 public repositories, 1 featured app, MPL-2.0 license, open source since 2026" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/activity-dark.svg" width="760">
+  </picture>
+</p>
+
+Live contributions and pinned repositories are shown directly below this README on the profile.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-light.svg">
+    <img alt="" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg" width="760">
+  </picture>
+</p>
+
+<p align="center"><sub>LESS NOISE. BETTER SOFTWARE.</sub></p>
+
+<p align="center"><em>路漫漫其修远兮，吾将上下而求索</em></p>
