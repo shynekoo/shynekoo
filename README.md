@@ -6,19 +6,7 @@
   </picture>
 </p>
 
-<p align="center"><sub><a href="#01--about">ABOUT</a> / <a href="#02--featured-project">FEATURED</a> / <a href="#03--tech-stack">STACK</a> / <a href="#04--activity">ACTIVITY</a></sub></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-light.svg">
-    <img alt="" src="https://raw.githubusercontent.com/shynekoo/shynekoo/main/assets/rule-dark.svg" width="760">
-  </picture>
-</p>
-
-## 01 / About
-
-**Shy** / shynekoo. Native Android in Java; interested in parsing, offline-first design and algorithms.
+<p align="center"><sub><a href="#02--featured-project">FEATURED</a> / <a href="#03--tech-stack">STACK</a> / <a href="#04--activity">ACTIVITY</a></sub></p>
 
 <p align="center">
   <picture>
